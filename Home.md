@@ -10,5 +10,5 @@ Grisbi est un programme écrit par des français et il respecte parfaitement l'e
 
 Site principal : [www.grisbi.org](http://fr.grisbi.org)
 
-La documentation au format pdf est disponible ici :(https://sourceforge.net/projects/grisbi/files/Documentation/)
+La documentation au format pdf est disponible ici :[Doc.pdf](https://sourceforge.net/projects/grisbi/files/Documentation/)
 ----
