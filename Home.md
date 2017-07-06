@@ -1,5 +1,7 @@
-Welcome to the grisbi wiki!
+# Welcome to the grisbi wiki!
+
 ===== Qu'est ce que Grisbi ? =====
+
 Grisbi est un logiciel de comptabilité personnelle sous licence GPL.
 
 Notre ambition est de vous proposer un programme le plus simple et le plus intuitif possible, pour un usage de base, tout en permettant un maximum de sophistication pour un usage avancé.
