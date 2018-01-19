@@ -17,3 +17,7 @@ http://fr.grisbi.org
 La documentation disponible
 * format HTML : http://grisbi.sourceforge.net/html/
 * format PDF : [Doc.pdf](https://sourceforge.net/projects/grisbi/files/Documentation/)
+
+### English version
+
+* HTML format: http://grisbi.sourceforge.net/html-en/
