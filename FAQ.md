@@ -12,6 +12,10 @@ See also "[Is it possible to launch a program in a specific language?](https://a
 
 ## Mailing lists
 
+For developers:
 - Development list: devel@listes.grisbi.org at http://listes.grisbi.org/mailman/listinfo/devel
+- grisbi-documentation - gestion de la documentation de grisbi: grisbi-documentation@framalistes.org at https://framalistes.org/sympa/info/grisbi-documentation
+
+For users:
 - User list: user@listes.grisbi.org at http://listes.grisbi.org/mailman/listinfo/user
 - French user list: user-french@listes.grisbi.org at http://listes.grisbi.org/mailman/listinfo/user-french
