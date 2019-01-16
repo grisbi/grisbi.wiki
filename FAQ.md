@@ -19,3 +19,16 @@ For developers:
 For users:
 - User list: user@listes.grisbi.org at http://listes.grisbi.org/mailman/listinfo/user
 - French user list: user-french@listes.grisbi.org at http://listes.grisbi.org/mailman/listinfo/user-french
+
+## How to use a Grisbi file from version 1.1.x (or newer) with a previous version or Grisbi?
+
+Open the account `.gsb` file using gedit (or equivalent editor) and replace the lines:
+
+         File_version="1.2.1"
+         Grisbi_version="1.1.95"
+by
+
+         File_version="0.6.0"
+         Grisbi_version="1.0.2"
+
+You may have to also update some Grisbi options.
