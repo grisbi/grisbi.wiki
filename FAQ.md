@@ -32,3 +32,8 @@ by
          Grisbi_version="1.0.2"
 
 You may have to also update some Grisbi options.
+
+### How to build Grisbi?
+
+If you want to (re)build Grisbi from the source code
+https://sourceforge.net/projects/grisbi/files/Documentation/CompilerGrisbiSous%20linux%20_GTK2_3.odt/download
