@@ -1,4 +1,37 @@
-La version du fichier de comptes .gsb a changé à partir de la version 1.1 de grisbi.
+La version du fichier de comptes .gsb a changé à partir de la version 1.1 de grisbi, comme suit :
+
+En-tête d’un fichier Grisbi version 1.1.1 :
+
+\<?xml version="1.0"?>
+
+\<Grisbi>
+
+	<General
+
+		File_version="1.1.1"
+
+		Grisbi_version="1.1.1"
+
+		Archive_file="0"
+
+
+En-tête d’un fichier Grisbi version 1.0.x
+
+\<?xml version="1.0"?>
+
+\<Grisbi>
+
+	<General
+
+		File_version="0.6.0"
+
+		Grisbi_version="1.0.1"
+
+		Crypt_file="0"
+
+		Archive_file="0"
+
+Pour convertir la version d'un fichier .gsb, il suffit donc de remplacer File_version et Grisbi_version par les valeurs de la version cible.
 
 Voici comment utiliser un fichier de version 1.0 avec grisbi 1.1 et suivants. Il s'agit d'un script très simple, que vous pourrez adapter à vos besoins.
 
