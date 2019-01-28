@@ -14,6 +14,7 @@ Voici comment utiliser un fichier de version 1.0 avec grisbi 1.1 et suivants. Il
 \# Le processus est le suivant :
 
 \# - le fichier de comptes créé précédemment par grisbi 1.0 (GTK2) est supposé en version 0.6.0
+
 \# - lancement de grisbi 1.2 (GTK3) par ce script ; grisbi exécute /usr/local/bin/grisbi en version  1.2 compilée localement :
 
 /usr/local/bin/grisbi /home/chemin de votre fichier de comptes/comptes.gsb
