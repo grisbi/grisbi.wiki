@@ -358,7 +358,7 @@ sed -i -e "4s/1.2.1/0.6.0/g" comptes.gsb
 
 sed -i -e "5s/1.1.95/1.0.4/g" comptes.gsb
 
-# -le fichier de comptes est enregistré en version 1.2
+\# -le fichier de comptes est enregistré en version 1.2
 
 \# NB : les numéros de version 1.2.1 et 1.1.95 ci-dessus doivent être remplacés par les nouvelles valeurs si les versions ont changé, sinon la conversion ne se fait pas.
 
