@@ -35,7 +35,7 @@ $ mkdir grisbi_gtk2
 La compilation va se passer dans ce répertoire.
 
 
-1- Récupération des sources dans le dépôt git
+### 1- Récupération des sources dans le dépôt git
 
 Dans un terminal, entrez :
 
