@@ -321,7 +321,7 @@ Il suffit de modifier l’en-tête du fichier comme indiqué ci dessous. Le fich
 
 En-tête d’un fichier Grisbi version 1.1.1 :
 
-<?xml version="1.0"?>
+\<?xml version="1.0"?>
 
 <Grisbi>
 
@@ -336,7 +336,7 @@ En-tête d’un fichier Grisbi version 1.1.1 :
 
 En-tête d’un fichier Grisbi version 1.0.x
 
-<?xml version="1.0"?>
+\<?xml version="1.0"?>
 
 <Grisbi>
 
