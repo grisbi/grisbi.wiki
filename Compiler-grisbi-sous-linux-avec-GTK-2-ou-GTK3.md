@@ -157,9 +157,9 @@ libgtk-3-dev et libgtk-3-bin
 
 libgsf-1-dev 
 
-libdbus-1-dev _____n’existe pas dans Debian
+libdbus-1-dev      (n’existe pas dans Debian)
 
-dconf-editor _____permet de voir les options de grisbi
+dconf-editor      (permet de voir les options de grisbi)
 
 gsettings-desktop-schemas
 
@@ -167,7 +167,7 @@ libproxy1-plugin-gsettings
 
 libofx-dev _Option
 
-libgoffice-0.10-dev _Option
+libgoffice-0.10-dev      (Option)
 
 Pour Debian :
 
