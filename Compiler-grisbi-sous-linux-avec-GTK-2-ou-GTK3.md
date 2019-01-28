@@ -51,12 +51,15 @@ Pour compiler la version 1.0.x de grisbi vérifiez que :
 
 $ git branch
  
-renvoie bien, avec l’astérisque :
+renvoie bien, avec l’astérisque :+1: 
+
 	* grisbi-1.0.x
   	grisbi-gtk3-2
   	master
 Si ce n’est pas le cas entrez :
+
 $ git checkout grisbi-1.0.x
+
 qui renvoie :
 
 	Basculement sur la branche 'grisbi-1.0.x'
