@@ -33,7 +33,7 @@ La version du fichier de comptes .gsb a changé à partir de la version 1.1 de g
 
 Pour convertir la version d'un fichier .gsb, il suffit donc de remplacer File_version et Grisbi_version par les valeurs de la version cible.
 
-Voici comment utiliser un fichier de version 1.0 avec grisbi 1.1 et suivants. Il s'agit d'un script très simple, que vous pourrez adapter à vos besoins.
+Le script suivant permet d'utiliser un fichier de version 1.0 avec grisbi 1.1 et suivants, et de reconvertir le fichier en version 1.0 apres fermeture de grisbi. Il s'agit d'un script très simple, que vous pourrez adapter à vos besoins.
 
 ****************** **************************************************
 \#!/bin/bash
