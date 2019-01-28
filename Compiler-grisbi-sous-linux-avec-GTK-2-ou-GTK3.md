@@ -323,7 +323,7 @@ En-tête d’un fichier Grisbi version 1.1.1 :
 
 \<?xml version="1.0"?>
 
-<Grisbi>
+\<Grisbi>
 
 	<General
 
@@ -338,7 +338,7 @@ En-tête d’un fichier Grisbi version 1.0.x
 
 \<?xml version="1.0"?>
 
-<Grisbi>
+\<Grisbi>
 
 	<General
 
