@@ -20,7 +20,7 @@ Pour Ubuntu et Debian :
 Pour Archlinux :
 Les bibliothèques de développement sont incluses dans les bibliothèques standard, donc il vous suffit d'avoir installé glib2, gtk2, openssl et libofx.
 
-COMPILATION DE GRISBI AVEC GTK2
+## COMPILATION DE GRISBI AVEC GTK2
 
 NOTE : Le dépôt des sources à jour de grisbi toutes versions est maintenant sur GitHub. Il faut donc changer de dépôt et refaire un git clone.
 
@@ -123,7 +123,7 @@ $ grisbi
 
 
 
-AVANT DE COMPILER AVEC GTK3
+## AVANT DE COMPILER AVEC GTK3
 
 Vous avez déjà installé les dépendances pour GTK2 (voir plus haut), et ce n'est pas spécialement la peine de les supprimer, surtout si vous utilisez aussi Grisbi 1.0. Donc en plus, installez les dépendances pour GTK3 :
 
@@ -144,7 +144,7 @@ libdbusmenu-gtk3-dev
 Au cas où il vous faudrait importer un fichier crypté, il faut installer libssl-dev pour pouvoir l’ouvrir.
 
 
-COMPILATION DE GRISBI 1.1 AVEC GTK3
+## COMPILATION DE GRISBI 1.1 AVEC GTK3
 
 Pour l'instant Grisbi avec GTK3 ne peut être installé que dans le répertoire /usr/local/, donc pour plusieurs utilisateurs.
 
@@ -247,7 +247,7 @@ Vérifiez que le menu Aide - À Propos affiche bien sa version 1.1.x et la versi
 IMPORTANT : Si vous ouvrez le fichier de comptes original (celui utilisé avec l'ancien grisbi 1.0 avec GTK2), par exemple Mescomptes.gsb, il faut tout de suite l'enregistrer sous un autre nom, par exemple Mescomptes_GTK3.gsb , car Grisbi avec GTK3 peut convertir un fichier de Grisbi en GTK2, mais pas l'inverse, et vous pourriez vous retrouver avec un fichier de comptes inutilisable par Grisbi en GTK2.
 
 
-Récupération d’un fichier de comptes version GTK3 vers un fichier version GTK2
+## Récupération d’un fichier de comptes version GTK3 vers un fichier version GTK2
 
 Il suffit de modifier l’en-tête du fichier comme indiqué ci dessous. Le fichier de comptes de Grisbi est un fichier au format XML et on l’ouvre avec un simple éditeur de texte (et en aucun cas avec un logiciel de traitement de texte).
 
