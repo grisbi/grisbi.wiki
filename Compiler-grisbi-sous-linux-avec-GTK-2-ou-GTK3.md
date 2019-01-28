@@ -29,6 +29,7 @@ Vous pouvez vouloir utiliser Grisbi pour vous seul, ou bien pour plusieurs utili
 Dans les deux cas, il est conseillé de créer un répertoire dans votre dossier personnel, par exemple devel/ ; mais comme vous pourriez vouloir compiler aussi Grisbi avec GTK3, il faudra avoir deux répertoires séparés, donc créer un sous-répertoire grisbi_gtk2 ; dans votre dossier personnel, entrez :
 
 $ mkdir devel/
+
 $ mkdir grisbi_gtk2
 
 La compilation va se passer dans ce répertoire.
