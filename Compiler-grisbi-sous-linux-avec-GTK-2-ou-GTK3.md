@@ -3,7 +3,7 @@ Cette procédure donne tous les éléments (en principe !) pour compiler Grisbi 
 Si des informations manquent ou ne sont pas assez claires, merci de me le signaler à :
 Jean-Luc DUFLOT jielbil@jld78.fr
 
-# AVANT DE COMPILER AVEC GTK2
+## AVANT DE COMPILER AVEC GTK2
 
 Un certain nombre de bibliothèques sont nécessaires pour compiler Grisbi avec toutes ses fonctionnalités.
     en base : glib2-devel, gtk2-devel, gettext, libtool, intltool
