@@ -131,6 +131,7 @@ Pour l'usage par plusieurs utilisateurs, vérifiez le contenu de la variable $PA
 $ echo $PATH
 
 qui doit retourner quelque chose comme :
+
 /usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games
 
 Si le chemin /usr/local/bin manque, ajoutez-le par :
