@@ -95,7 +95,7 @@ $ make
 Pour Mageia, Fedora, etc. :
 $ su
 [mot de passe administrateur]
-# make install
+\# make install
 
 Pour Ubuntu :
 $ sudo make install
