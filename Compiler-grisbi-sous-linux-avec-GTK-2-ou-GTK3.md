@@ -38,16 +38,19 @@ La compilation va se passer dans ce répertoire.
 1- Récupération des sources dans le dépôt git
 
 Dans un terminal, entrez :
+
 $ cd devel/grisbi_gtk2
 
 Effacez ou renommez le répertoire grisbi, s’il existe. Un autre répertoire grisbi sera créé au moment de la récupération des sources.
 
 Et récupérez les sources :
+
 $ git clone https://github.com/grisbi/grisbi.git
 
 Pour compiler la version 1.0.x de grisbi vérifiez que :
 
-$ git branch 
+$ git branch
+ 
 renvoie bien, avec l’astérisque :
 	* grisbi-1.0.x
   	grisbi-gtk3-2
@@ -55,6 +58,7 @@ renvoie bien, avec l’astérisque :
 Si ce n’est pas le cas entrez :
 $ git checkout grisbi-1.0.x
 qui renvoie :
+
 	Basculement sur la branche 'grisbi-1.0.x'
 	Votre branche est à jour avec 'origin/grisbi-1.0.x'.
 
@@ -64,9 +68,11 @@ qui renvoie :
 Pour avoir la dernière version de développement il faut mettre régulièrement à jour votre dépôt. Allez dans le répertoire des sources, ici ~/devel/grisbi_gtk2.
 
 Dans un terminal, nettoyez les sources :
+
 $ make clean && make distclean
 
 puis mettez à jour les sources :
+
 $ git pull --rebase
 
 
@@ -82,33 +88,43 @@ $ ./autogen.sh
 Une fois cela fait, suivant que Grisbi sera utilisé par vous seul, ou par plusieurs utilisateurs il faut indiquer un chemin différent dans la commande configure.
 
 Pour l'usage par vous seul, l'installation sera faite dans un sous-répertoire du répertoire devel/grisbi_gtk2 ; entrez :
+
 $ ./configure --prefix=/home/gilles/devel/grisbi_gtk2/grisbi-compil/
 
 Pour l'usage par plusieurs utilisateurs, l'installation sera faite dans le répertoire par défaut /usr/local/ ; entrez :
+
 $ ./configure
 
 Ensuite, compilez le source ; si vous avez un processeur multicœurs, vous pouvez l'indiquer à la commande make par l'option -jN, avec N égal au nombre de cœurs+1 ; par exemple, pour 4 cœurs, entrez make -j5 ; la compilation sera alors beaucoup plus rapide :
+
 $ make
 
 
 4- Installation du code compilé
 
 Pour Mageia, Fedora, etc. :
+
 $ su
+
 [mot de passe administrateur]
+
 \# make install
 
 Pour Ubuntu :
+
 $ sudo make install
+
 [mot de passe utilisateur]
 
 
 5- Lancement de Grisbi
 
 Pour l'usage par vous seul, dans votre dossier personnel, entrez :
+
 $ ~/devel/grisbi_gtk2/grisbi-compil/bin/grisbi
 
 Pour l'usage par plusieurs utilisateurs, vérifiez le contenu de la variable $PATH par :
+
 $ echo $PATH
 
 qui doit retourner quelque chose comme :
