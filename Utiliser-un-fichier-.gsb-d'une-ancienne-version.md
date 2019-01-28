@@ -1,6 +1,6 @@
 La version du fichier de comptes .gsb a changé à partir de la version 1.1 de grisbi.
 
-Voici comment utiliser un fichier de version1.0 avec grisbi 1.1 et suivants. Il s'agit d'un script très simpl, que vous pourrez adapter à vos besoins.
+Voici comment utiliser un fichier de version 1.0 avec grisbi 1.1 et suivants. Il s'agit d'un script très simple, que vous pourrez adapter à vos besoins.
 
 ****************** **************************************************
 \#!/bin/bash
