@@ -324,9 +324,13 @@ En-tête d’un fichier Grisbi version 1.1.1 :
 <?xml version="1.0"?>
 
 <Grisbi>
+
 	<General
+
 		File_version="1.1.1"
+
 		Grisbi_version="1.1.1"
+
 		Archive_file="0"
 
 
@@ -335,10 +339,15 @@ En-tête d’un fichier Grisbi version 1.0.x
 <?xml version="1.0"?>
 
 <Grisbi>
+
 	<General
+
 		File_version="0.6.0"
+
 		Grisbi_version="1.0.1"
+
 		Crypt_file="0"
+
 		Archive_file="0"
 
 Il suffit donc de remplacer File_version et Grisbi_version par les valeurs de la version 1.0.x pour retrouver un fichier opérationnel.
