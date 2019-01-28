@@ -165,7 +165,7 @@ gsettings-desktop-schemas
 
 libproxy1-plugin-gsettings
 
-libofx-dev _Option
+libofx-dev      (Option)
 
 libgoffice-0.10-dev      (Option)
 
