@@ -1,4 +1,4 @@
-La version du fichier de comptes .gsb a changé à partir de la version 1.1 de grisbi, comme suit :
+La version du fichier de comptes .gsb a changé à partir de la version 1.1 de grisbi, comme dans cet EXEMPLE :
 
 ### En-tête d’un fichier Grisbi version 1.1.1 :
 
