@@ -1,6 +1,6 @@
 La version du fichier de comptes .gsb a changé à partir de la version 1.1 de grisbi, comme suit :
 
-En-tête d’un fichier Grisbi version 1.1.1 :
+### En-tête d’un fichier Grisbi version 1.1.1 :
 
 \<?xml version="1.0"?>
 
@@ -15,7 +15,7 @@ En-tête d’un fichier Grisbi version 1.1.1 :
 		Archive_file="0"
 
 
-En-tête d’un fichier Grisbi version 1.0.x
+### En-tête d’un fichier Grisbi version 1.0.x
 
 \<?xml version="1.0"?>
 
