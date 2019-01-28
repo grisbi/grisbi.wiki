@@ -152,17 +152,27 @@ $ grisbi
 Vous avez déjà installé les dépendances pour GTK2 (voir plus haut), et ce n'est pas spécialement la peine de les supprimer, surtout si vous utilisez aussi Grisbi 1.0. Donc en plus, installez les dépendances pour GTK3 :
 
 Pour Ubuntu ou Debian :
+
 libgtk-3-dev et libgtk-3-bin
+
 libgsf-1-dev 
+
 libdbus-1-dev 				n’existe pas dans Debian
+
 dconf-editor				permet de voir les options de grisbi
+
 gsettings-desktop-schemas
+
 libproxy1-plugin-gsettings
+
 libofx-dev					Option
+
 libgoffice-0.10-dev 			Option
 
 Pour Debian :
+
 gtk-sharp3
+
 libdbusmenu-gtk3-dev 
 
 Au cas où il vous faudrait importer un fichier crypté, il faut installer libssl-dev pour pouvoir l’ouvrir.
