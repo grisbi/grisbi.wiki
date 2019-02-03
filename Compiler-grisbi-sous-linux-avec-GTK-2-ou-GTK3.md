@@ -47,11 +47,15 @@ Et récupérez les sources :
 
 $ git clone https://github.com/grisbi/grisbi.git
 
+puis :
+
+$ cd grisbi
+
 Pour compiler la version 1.0.x de grisbi vérifiez que :
 
 $ git branch
  
-renvoie bien, avec l’astérisque :+1: 
+renvoie bien, avec l’astérisque :
 
 	* grisbi-1.0.x
   	grisbi-gtk3-2
