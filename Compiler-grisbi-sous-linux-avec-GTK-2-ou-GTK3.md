@@ -27,7 +27,7 @@ modifier que si vous connaissez le mot de passe ; par défaut, il n’est pas ch
 
 ATTENTION : il n’existe aucune méthode pour récupérer un fichier chiffré dont on a perdu le mot de passe.
 
-ATTENTION : pour une raison inconnue, l’utilisation de cette fonction de Grisbi sous Windows peut rendre le fichier de comptes totalement inutilisable ; il est donc recommandé de faire des sauvegardes très souvent, ou mieux encore, de ne pas l’utiliser : son utilisation est à vos risques et périls.
+ATTENTION : pour une raison inconnue, l’utilisation de cette fonction de Grisbi sous Windows peut rendre le fichier de comptes totalement inutilisable ; il est donc recommandé de faire des sauvegardes très souvent, ou mieux encore, de ne pas l’utiliser : son utilisation est à vos risques et périls !
 
 
 ## COMPILATION DE GRISBI AVEC GTK2
