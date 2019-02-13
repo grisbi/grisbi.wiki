@@ -20,6 +20,16 @@ Pour Ubuntu et Debian :
 Pour Archlinux :
 Les bibliothèques de développement sont incluses dans les bibliothèques standard, donc il vous suffit d'avoir installé glib2, gtk2, openssl et libofx.
 
+Note importante :
+
+Le chiffrement du fichier de comptes permet de ne le lire et le
+modifier que si vous connaissez le mot de passe ; par défaut, il n’est pas chiffré ;
+
+ATTENTION : il n’existe aucune méthode pour récupérer un fichier chiffré dont on a perdu le mot de passe.
+
+ATTENTION : pour une raison inconnue, l’utilisation de cette fonction de Grisbi sous Windows peut rendre le fichier de comptes totalement inutilisable ; il est donc recommandé de faire des sauvegardes très souvent, ou mieux encore, de ne pas l’utiliser : son utilisation est à vos risques et périls.
+
+
 ## COMPILATION DE GRISBI AVEC GTK2
 
 NOTE : Le dépôt des sources à jour de grisbi toutes versions est maintenant sur GitHub. Il faut donc changer de dépôt et refaire un git clone.
@@ -89,7 +99,7 @@ puis mettez à jour les sources :
 Nous partons de l’exemple que l'utilisateur est ici gilles et que vous êtes dans le répertoire ~/devel/
 
 ```
-$ cd grisbi_gtk2
+$ cd grisbi_gtk2/grisbi
 $ ./autogen.sh
 ```
 
@@ -154,7 +164,7 @@ Puis lancez Grisbi :
 
 ## AVANT DE COMPILER AVEC GTK3
 
-Vous avez déjà installé les dépendances pour GTK2 (voir plus haut), et ce n'est pas spécialement la peine de les supprimer, surtout si vous utilisez aussi Grisbi 1.0. Donc en plus, installez les dépendances pour GTK3 :
+Vous avez déjà installé les dépendances pour GTK2 (voir plus haut), et ce n'est pas spécialement la peine de les supprimer, surtout si vous utilisez aussi Grisbi 1.0. Donc, vérifiez bien qu’elles sont installées, et EN PLUS, installez les dépendances pour GTK3 :
 
 Pour Ubuntu ou Debian :
 
