@@ -1,5 +1,11 @@
 # Frequently Asked Questions
 
+## Where are the Preferences menu on Gnome?
+
+Go in the menu at the **top** of the screen:
+
+![](http://en.grisbi.org/public/Preferences.png)
+
 ## macOS
 
 ### How to start Grisbi in another language?
@@ -33,7 +39,7 @@ by
 
 You may have to also update some Grisbi options.
 
-### How to build Grisbi?
+## How to build Grisbi?
 
 If you want to (re)build Grisbi from the source code
 https://sourceforge.net/projects/grisbi/files/Documentation/CompilerGrisbiSous%20linux%20_GTK2_3.odt/download
