@@ -8,6 +8,14 @@ Go in the menu at the **top** of the screen:
 
 ## macOS
 
+### Catalina
+
+Because of the improved security in Catalina Grisbi can't access documents in your `~/Documents/` and some other user directories.
+
+Grisbi **can** access documents in the user home directory. So for now you can move your `.gsb` files in your home directory.
+
+A bug is already opened at http://www.grisbi.org/bugsreports/view.php?id=1952. Grisbi Developers are working on it.
+
 ### How to start Grisbi in another language?
 
 If your macOS is configured to use a non English language (French or Japanese) but you want to have Grisbi in English do in a Terminal window:
