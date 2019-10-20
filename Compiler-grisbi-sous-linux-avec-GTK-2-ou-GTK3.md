@@ -181,7 +181,7 @@ $ grisbi
 
 ### Avant de compiler
 
-Vous avez déjà installé les dépendances pour GTK2 (voir plus haut), et ce n'est pas spécialement la peine de les supprimer, surtout si vous utilisez aussi Grisbi 1.0. Donc, vérifiez bien qu’elles sont installées, et *en plus* installez les dépendances pour GTK3 :
+Vous avez déjà installé les dépendances pour GTK2 (voir [plus haut](https://github.com/grisbi/grisbi/wiki/Compiler-grisbi-sous-linux-avec-GTK-2-ou-GTK3#avant-de-compiler)), et ce n'est pas spécialement la peine de les supprimer, surtout si vous utilisez aussi Grisbi 1.0. Donc, vérifiez bien qu’elles sont installées, et *en plus* installez les dépendances pour GTK3 :
 
 Pour Ubuntu ou Debian :
 * `libgtk-3-dev` et `libgtk-3-bin`
