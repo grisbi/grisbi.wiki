@@ -49,4 +49,4 @@ You may have to also update some Grisbi options.
 
 ## How to build Grisbi?
 
-If you want to (re)build Grisbi from the source code, you can follow [these instructions](https://sourceforge.net/projects/grisbi/files/Documentation/DocTechnique%20-%20Compiler%20sous%20linux%20avec%20GTK%202%20ou%20GTK3_V3.odt) (in French).
+If you want to (re)build Grisbi from the source code, you can follow [these instructions](https://github.com/grisbi/grisbi/wiki/Compiler-grisbi-sous-linux-avec-GTK-2-ou-GTK3) (in French).
