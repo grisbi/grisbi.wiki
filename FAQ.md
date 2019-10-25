@@ -4,7 +4,11 @@
 
 Go in the menu at the **top** of the screen:
 
-![](http://en.grisbi.org/public/Preferences.png)
+![](https://en.grisbi.org/public/Preferences.png)
+
+You may also need to change Gnome Tweaks configuration to disable the "Application Menu" in the "Top Bar" section.
+
+![](https://en.grisbi.org/public/tweaks.png)
 
 ## macOS
 
