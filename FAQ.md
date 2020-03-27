@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-## Where are the Preferences menu on Gnome?
+## Where is the Preferences menu on Gnome?
 
 Go in the menu at the **top** of the screen:
 
