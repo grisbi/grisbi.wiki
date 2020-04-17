@@ -24,4 +24,4 @@ Because of the improved security in Catalina Grisbi can't access documents in yo
 
 Grisbi **can** access documents in the user home directory. So for now you can move your `.gsb` files in your home directory.
 
-A bug is already opened at http://www.grisbi.org/bugsreports/view.php?id=1952. Grisbi Developers are working on it.
+A bug is already opened at https://www.grisbi.org/bugsreports/view.php?id=1952. Grisbi Developers are working on it.
