@@ -18,10 +18,3 @@ The the system should display a new dialog. Click on "Open" to start Grisbi:
 
 ![](http://grisbi.sourceforge.net/wiki/grisbi4.png)
 
-# Access to files in the "Documents" directory
-
-Because of the improved security in Catalina Grisbi can't access documents in your `~/Documents/` and some other user directories.
-
-Grisbi **can** access documents in the user home directory. So for now you can move your `.gsb` files in your home directory.
-
-A bug is already opened at https://www.grisbi.org/bugsreports/view.php?id=1952. Grisbi Developers are working on it.
