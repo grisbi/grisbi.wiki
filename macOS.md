@@ -48,3 +48,7 @@ The the system should display a new dialog. Click on "Open" to start Grisbi:
 
 ![](http://grisbi.sourceforge.net/wiki/grisbi4.png)
 
+## Apple documentation
+
+* [Safely open apps on your Mac](https://support.apple.com/en-us/HT202491)
+* [Ouvrir des applications en toute sécurité sur votre Mac](https://support.apple.com/fr-fr/HT202491)
