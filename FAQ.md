@@ -14,6 +14,10 @@ You may also need to change Gnome Tweaks configuration to disable the "Applicati
 
 See [macOS](https://github.com/grisbi/grisbi/wiki/macOS)
 
+## Windows
+
+See [Windows](https://github.com/grisbi/grisbi/wiki/Windows)
+
 ## Mailing lists
 
 For developers:
