@@ -10,6 +10,16 @@ You may also need to change Gnome Tweaks configuration to disable the "Applicati
 
 ![](https://en.grisbi.org/public/tweaks.png)
 
+# How to search for records?
+
+Right-click on a record and you can find a "Search" entry in the pull-down menu:
+
+![](https://en.grisbi.org/public/Screenshots/search1.png)
+
+Then you get a search dialog:
+
+![](https://en.grisbi.org/public/Screenshots/search2.png)
+
 ## macOS
 
 See [macOS](https://github.com/grisbi/grisbi/wiki/macOS)
