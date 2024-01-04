@@ -21,8 +21,8 @@ La documentation disponible
 
 ### English version
 
-* HTML format: http://grisbi.sourceforge.net/html-en/
+* HTML format: https://grisbi.sourceforge.net/html-en/
 
 ### German version
 
-* HTML format: http://grisbi.sourceforge.net/de/grisbi-manuel.html
+* HTML format: https://grisbi.sourceforge.net/de/grisbi-manuel.html
