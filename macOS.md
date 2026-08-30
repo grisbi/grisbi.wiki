@@ -12,7 +12,7 @@ See also "[Is it possible to launch a program in a specific language?](https://a
 
 On Catalina and later versions of macOS the first time Grisbi tried to access the Documents folder you will get this dialog:
 
-![](http://grisbi.sourceforge.net/wiki/grisbi21.png)
+![](https://grisbi.sourceforge.net/wiki/grisbi21.png)
 
 macOS will then store the user decision in the Security & Privacy preferences. To change your decision to to System Preferences and then in Security & Privacy:
 
@@ -20,7 +20,7 @@ macOS will then store the user decision in the Security & Privacy preferences. T
 
 Select the Privacy tab and then the Files and Folders section:
 
-![](http://grisbi.sourceforge.net/wiki/grisbi23.png)
+![](https://grisbi.sourceforge.net/wiki/grisbi23.png)
 
 You can then grant or deny access to your directories.
 
@@ -30,13 +30,13 @@ The application is not notarized. Apple has not checked the binary does not cont
 
 So you may get this error dialog:
 
-![](http://grisbi.sourceforge.net/wiki/grisbi11.png)
+![](https://grisbi.sourceforge.net/wiki/grisbi11.png)
 
 To open Grisbi just do Control-clic on the icon and select Open in the pull-down menu:
-![](http://grisbi.sourceforge.net/wiki/grisbi12.png)
+![](https://grisbi.sourceforge.net/wiki/grisbi12.png)
 
 Then select Open again:
-![](http://grisbi.sourceforge.net/wiki/grisbi13.png)
+![](https://grisbi.sourceforge.net/wiki/grisbi13.png)
 
 # Run Grisbi for the first time (unknown developer)
 
@@ -44,7 +44,7 @@ The application is not signed by an official developer. This is because to be an
 
 So you may get this error dialog:
 
-![](http://grisbi.sourceforge.net/wiki/grisbi1.png)
+![](https://grisbi.sourceforge.net/wiki/grisbi1.png)
 
 You need to configure security to accept to run Grisbi. Open "System Preferences..." and select "Security and Privacy":
 
@@ -52,11 +52,11 @@ You need to configure security to accept to run Grisbi. Open "System Preferences
 
 Check the name of the blocked application is Grisbi and click on "Open anyway":
 
-![](http://grisbi.sourceforge.net/wiki/grisbi3.png)
+![](https://grisbi.sourceforge.net/wiki/grisbi3.png)
 
 The the system should display a new dialog. Click on "Open" to start Grisbi:
 
-![](http://grisbi.sourceforge.net/wiki/grisbi4.png)
+![](https://grisbi.sourceforge.net/wiki/grisbi4.png)
 
 ## Apple documentation
 
