@@ -20,7 +20,7 @@ The image says:
 
 This is because of Gatekeeper and Notarisation macOS security.
 
-## Solution
+# Solution
 
 1. Eject any mounted Grisbi volume
 
